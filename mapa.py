@@ -12,7 +12,7 @@ COLORES_CATEGORIA = {
     "gastronómico": "#ff7f0e",
     "aventura": "#8c564b",
 }
-COLOR_RUTA = "#d62728"
+COLOR_RUTA = "#7b1fa2"  # morado intenso, distinto del lila de "cultural"
 COLOR_CONEXION = "#7d8790"
 COLOR_INACTIVO = "#cfcfcf"
 MARGEN = 40
